@@ -5,5 +5,5 @@ numero2 = float(input("Digite o segundo numero: "))
 soma = numero1 + numero2
 print("A soma é: ", soma)
 
-subtracao = numero1 * numero2
+subtracao = numero1 - numero2
 print("A subtração é: ", subtracao)
