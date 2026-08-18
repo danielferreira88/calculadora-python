@@ -7,3 +7,6 @@ print("A soma é: ", soma)
 
 subtracao = numero1 - numero2
 print("A subtração é: ", subtracao)
+
+multiplicacao = numero1 * numero2
+print("A multiplicação é: ", multiplicacao)
