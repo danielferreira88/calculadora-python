@@ -13,3 +13,5 @@ print("A multiplicação é: ", multiplicacao)
 
 divisao = numero1 / numero2
 print("A divisão é: ", divisao)
+
+print("Calculadora completa!")
